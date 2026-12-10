@@ -16,7 +16,7 @@
 
 ---
 
-A mouse and keyboard macro automation tool for Linux featuring image recognition, built natively in Rust with support for both Wayland (KDE Plasma, GNOME, Hyprland, Sway) and X11.
+Native Rust mouse & keyboard macro automation for Linux with image recognition — full support on X11, KDE Plasma (Wayland/X11), and Hyprland; partial support on GNOME Wayland and Sway.
 <br><sup>*Fedora 44 KDE Host System * Universal Build & AppImage (Debian 12 base via Podman)*</sup>
 
 ---
